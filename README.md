@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ ठिकाना ढबला घोसी
+# 🛡️ ठिकाना ढाबला घोसी
 ## Thikana Dhabla Ghosi
 
 ### *बडगूजर राजपूत विरासत · Badgujar Rajput Heritage*
